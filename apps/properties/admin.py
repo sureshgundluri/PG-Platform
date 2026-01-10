@@ -15,6 +15,6 @@ class BedAdmin(admin.ModelAdmin):
     search_fields = ('status','room')
 
 
-admin.site.register(PGProperty)
-admin.site.register(Room)
-admin.site.register(Bed)
+admin.site.register(PGProperty,PGPropertyAdmin)
+admin.site.register(Room,RoomAdmin)
+admin.site.register(Bed,BedAdmin)

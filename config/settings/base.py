@@ -13,6 +13,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'apps.accounts.apps.AccountsConfig',
     'apps.properties.apps.PropertiesConfig',
+    'apps.tenants.apps.TenantsConfig',
+    'apps.finance.apps.FinanceConfig',
 ]
 
 MIDDLEWARE = [
